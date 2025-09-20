@@ -1,0 +1,12 @@
+﻿@model Homework16_ASP.NET.Models.Note
+
+<h2>@Model.Title</h2>
+
+<p>@Model.Content</p>
+<p>Created: @Model.CreatedAt.ToString("g")</p>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Edit</a> |
+    <a asp-action="Delete" asp-route-id="@Model.Id">Delete</a> |
+    <a asp-action="Index">Back to list</a>
+</p>

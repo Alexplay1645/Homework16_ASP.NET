@@ -1,0 +1,17 @@
+﻿@model Homework16_ASP.NET.Models.Note
+
+<h2>Create Note</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label asp-for="Title"></label>
+        <input asp-for="Title" />
+        <span asp-validation-for="Title" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="Content"></label>
+        <textarea asp-for="Content"></textarea>
+        <span asp-validation-for="Content" style="color:red"></span>
+    </div>
+    <button type="submit">Create</button>
+</form>
